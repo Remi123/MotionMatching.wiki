@@ -11,5 +11,6 @@ To learn about Motion Matching :
 
 While those resources are good, this implementation has slight differences that must be taken into consideration that will be explained in each relevant section of this wiki.
 
+The goal of this repo is to be a framework for Motion Matching. It provide a set of classes to analyze your animations, some general features about animations like categories and weights, and some helper to query for the best match.
 
 
